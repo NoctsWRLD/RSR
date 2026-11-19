@@ -1,0 +1,60 @@
+/* Drsni vsebnik: na ozkem zaslonu se pomika samo tabela */
+.table-wrap { overflow-x: auto; }
+
+table {
+  width: 100%;
+  min-width: 32rem;
+  border-collapse: collapse;
+}
+caption {
+  padding-bottom: var(--space-m);
+  text-align: left;
+  color: var(--c-muted);
+}
+th,
+td {
+  padding: var(--space-m);
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--c-line);
+}
+thead th {
+  color: var(--c-muted);
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-bottom: 2px solid var(--c-text);
+}
+tbody th { width: 30%; }
+
+/* Pomembni podatki: cinober črta na robu in krepko besedilo */
+tr.important th { border-left: 3px solid var(--c-mark); }
+tr.important td { font-weight: 700; }
+
+@media (min-width: 768px) {
+  table { min-width: 0; }
+}
+
+/* Kalkulator */
+.kalkulator { display: grid; gap: var(--space-m); max-width: 24rem; }
+.kalkulator label { display: grid; gap: var(--space-s); color: var(--c-muted); }
+.kalkulator input {
+  padding: var(--space-s);
+  font: inherit;
+  color: var(--c-text);
+  background: transparent;
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius);
+}
+.kalkulator button {
+  justify-self: start;
+  padding: 0.75rem 1.5rem;
+  font: inherit;
+  font-weight: 700;
+  color: var(--c-mark-ink);
+  background: var(--c-mark);
+  border: 0;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+.rezultat { margin-top: var(--space-m); font-weight: 700; }

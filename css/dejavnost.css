@@ -1,0 +1,37 @@
+/* Hierarhija: naslov članka je večji od naslovov razdelkov */
+article > h2 { font-size: 2rem; }
+article > p { font-size: 1.2rem; color: var(--c-muted); }
+
+/* Oblikovan seznam: vrstice, ločene s tanko črto */
+.dot-list {
+  margin: 0 0 var(--space-m);
+  padding: 0;
+  list-style: none;
+}
+.dot-list li {
+  padding: var(--space-s) 0;
+  border-bottom: 1px solid var(--c-line);
+}
+.dot-list li::before {
+  content: "— ";
+  color: var(--c-mark);
+}
+
+/* Slika + besedilo */
+.media { display: grid; gap: var(--space-l); }
+
+@media (min-width: 768px) {
+  .media { grid-template-columns: 1fr 1fr; align-items: start; }
+}
+
+/* Kartice iz JS: ločene s tanko črto, brez škatel */
+.kartice { display: grid; gap: var(--space-l); margin: 0; padding: 0; list-style: none; }
+.kartica { padding-top: var(--space-m); border-top: 1px solid var(--c-line); }
+.kartica h3 { margin: 0 0 var(--space-s); }
+.kartica .meta { color: var(--c-muted); font-size: 0.875rem; }
+.mesta { font-weight: 700; color: var(--c-accent); }
+.mesta.zasedeno { color: var(--c-muted); text-decoration: line-through; }
+
+@media (min-width: 768px) {
+  .kartice { grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); }
+}
