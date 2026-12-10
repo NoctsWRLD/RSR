@@ -139,3 +139,83 @@ footer p {
     grid-column: 1 / -1;
   }
 }
+
+.article-heading {
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.article-lead {
+  color: var(--c-muted);
+  font-size: 1.2rem;
+}
+
+.dot-list {
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.dot-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--c-line);
+}
+
+.dot-list li::before {
+  content: '— ';
+  color: var(--c-mark);
+}
+
+.media {
+  display: grid;
+  gap: 32px;
+}
+
+.media figure {
+  margin: 0;
+}
+
+.media figcaption {
+  margin-top: 8px;
+  color: var(--c-muted);
+  font-size: 0.875rem;
+}
+
+.activity-list {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.activity-card {
+  padding-top: 16px;
+  border-top: 1px solid var(--c-line);
+}
+
+.activity-card .meta {
+  color: var(--c-muted);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.slots {
+  color: var(--c-accent);
+  font-weight: 700;
+}
+
+.slots.full {
+  color: var(--c-muted);
+  text-decoration: line-through;
+}
+
+@media (min-width: 768px) {
+  .media {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+
+  .activity-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
