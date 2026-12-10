@@ -14,12 +14,27 @@ function getPageFromHash() {
 }
 
 function Navigation({ page }) {
+  const [greeting, setGreeting] = useState('')
+
+  useEffect(() => {
+    function updateGreeting() {
+      const now = new Date()
+      const hour = now.getHours()
+      const text = hour < 12 ? 'Dobro jutro' : hour < 18 ? 'Dober dan' : 'Dober večer'
+      setGreeting(`${text} - ${now.toLocaleTimeString('sl-SI')}`)
+    }
+
+    updateGreeting()
+    const timer = window.setInterval(updateGreeting, 1000)
+    return () => window.clearInterval(timer)
+  }, [])
+
   return (
     <header className="site-header">
       {page === 'predstavitev' ? (
         <>
           <p className="greeting" aria-live="off">
-            Osebni fotografski hobi
+            {greeting}
           </p>
           <h1>Fotografiranje avtomobilov</h1>
           <p className="intro">
@@ -429,6 +444,14 @@ function App() {
     window.addEventListener('hashchange', handleHashChange)
     return () => window.removeEventListener('hashchange', handleHashChange)
   }, [])
+
+  useEffect(() => {
+    const label = pages.find((item) => item.id === page)?.label ?? 'Predstavitev'
+    document.title =
+      page === 'predstavitev'
+        ? 'Fotografiranje avtomobilov | NoctsMedia'
+        : `${label} | Fotografiranje avtomobilov`
+  }, [page])
 
   return (
     <>
