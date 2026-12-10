@@ -140,6 +140,90 @@ footer p {
   }
 }
 
+.contact-form {
+  max-width: 40rem;
+}
+
+.contact-form fieldset {
+  margin: 0 0 32px;
+  padding: 0;
+  border: 0;
+}
+
+.contact-form legend {
+  margin-bottom: 16px;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.contact-form fieldset fieldset legend {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 12px;
+  border: 1px solid var(--c-muted);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--c-text);
+  font: inherit;
+}
+
+.field textarea {
+  min-height: 160px;
+  resize: vertical;
+}
+
+.field select option {
+  background: var(--c-canvas);
+}
+
+.radio {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 8px;
+  margin-right: 32px;
+}
+
+.radio input {
+  accent-color: var(--c-mark);
+}
+
+.contact-form > button {
+  min-height: 44px;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--c-mark);
+  color: var(--c-mark-ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: filter 140ms ease-out, transform 80ms ease-out;
+}
+
+.contact-form > button:hover {
+  filter: brightness(1.08);
+}
+
+.form-status {
+  margin-top: 16px;
+  color: var(--c-accent);
+  font-weight: 700;
+}
+
 .table-wrap {
   overflow-x: auto;
 }
