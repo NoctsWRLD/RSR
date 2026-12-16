@@ -1,0 +1,400 @@
+.site-header,
+main,
+footer {
+  width: min(1120px, calc(100% - 32px));
+  margin-inline: auto;
+}
+
+.site-header {
+  padding: 32px 0 24px;
+}
+
+.site-header h1 {
+  max-width: 12ch;
+  margin: 0;
+  padding-left: 16px;
+  border-left: 3px solid var(--c-mark);
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  line-height: 1;
+}
+
+.greeting,
+.intro {
+  color: var(--c-muted);
+}
+
+.greeting {
+  margin: 0 0 12px;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.intro {
+  max-width: 42rem;
+  margin-top: 16px;
+  font-size: 1.2rem;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  margin: 32px 0 0;
+  padding: 16px 0;
+  list-style: none;
+  border-top: 1px solid var(--c-line);
+  border-bottom: 1px solid var(--c-line);
+}
+
+nav a {
+  color: var(--c-muted);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a[aria-current='page'] {
+  color: var(--c-text);
+}
+
+nav a[aria-current='page'] {
+  text-decoration: underline 2px var(--c-mark);
+  text-underline-offset: 6px;
+}
+
+.home-grid {
+  display: grid;
+  gap: 32px;
+  padding-block: 24px 48px;
+}
+
+main section {
+  padding-top: 32px;
+  border-top: 1px solid var(--c-line);
+}
+
+.wide-section {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.wide-section figure {
+  margin: 24px 0 0;
+}
+
+.wide-section img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #242018;
+}
+
+.wide-section figcaption {
+  margin-top: 8px;
+  color: var(--c-muted);
+  font-size: 0.875rem;
+}
+
+.cta {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  margin-top: 16px;
+  padding: 12px 24px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: var(--c-mark);
+  color: var(--c-mark-ink);
+  font-weight: 700;
+  text-decoration: none;
+  transition: filter 140ms ease-out, transform 80ms ease-out;
+}
+
+.cta:hover {
+  filter: brightness(1.08);
+}
+
+.cta:active,
+button:active {
+  transform: scale(0.97);
+}
+
+footer {
+  padding: 24px 0 32px;
+  border-top: 1px solid var(--c-line);
+  color: var(--c-muted);
+}
+
+footer p {
+  margin: 0;
+}
+
+@media (min-width: 768px) {
+  .home-grid {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 32px;
+  }
+
+  .wide-section {
+    grid-column: 1 / -1;
+  }
+}
+
+.contact-form {
+  max-width: 40rem;
+}
+
+.contact-form fieldset {
+  margin: 0 0 32px;
+  padding: 0;
+  border: 0;
+}
+
+.contact-form legend {
+  margin-bottom: 16px;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.contact-form fieldset fieldset legend {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 12px;
+  border: 1px solid var(--c-muted);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--c-text);
+  font: inherit;
+}
+
+.field textarea {
+  min-height: 160px;
+  resize: vertical;
+}
+
+.field select option {
+  background: var(--c-canvas);
+}
+
+.radio {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 8px;
+  margin-right: 32px;
+}
+
+.radio input {
+  accent-color: var(--c-mark);
+}
+
+.contact-form > button {
+  min-height: 44px;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--c-mark);
+  color: var(--c-mark-ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: filter 140ms ease-out, transform 80ms ease-out;
+}
+
+.contact-form > button:hover {
+  filter: brightness(1.08);
+}
+
+.form-status {
+  margin-top: 16px;
+  color: var(--c-accent);
+  font-weight: 700;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 32rem;
+  border-collapse: collapse;
+}
+
+caption {
+  padding-bottom: 16px;
+  text-align: left;
+  color: var(--c-muted);
+}
+
+th,
+td {
+  padding: 16px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--c-line);
+}
+
+thead th {
+  color: var(--c-muted);
+  font-size: 0.875rem;
+  border-bottom: 2px solid var(--c-text);
+}
+
+tbody th {
+  width: 30%;
+}
+
+tr.important th {
+  border-left: 3px solid var(--c-mark);
+}
+
+tr.important td {
+  font-weight: 700;
+}
+
+.calculator {
+  display: grid;
+  max-width: 24rem;
+  gap: 16px;
+}
+
+.calculator label {
+  display: grid;
+  gap: 8px;
+  color: var(--c-muted);
+}
+
+.calculator input {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--c-line);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--c-text);
+  font: inherit;
+}
+
+.calculator button {
+  justify-self: start;
+  min-height: 44px;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--c-mark);
+  color: var(--c-mark-ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: filter 140ms ease-out, transform 80ms ease-out;
+}
+
+.calculator button:hover {
+  filter: brightness(1.08);
+}
+
+.result {
+  margin-top: 16px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (min-width: 768px) {
+  table {
+    min-width: 0;
+  }
+}
+
+.article-heading {
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.article-lead {
+  color: var(--c-muted);
+  font-size: 1.2rem;
+}
+
+.dot-list {
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.dot-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--c-line);
+}
+
+.dot-list li::before {
+  content: '— ';
+  color: var(--c-mark);
+}
+
+.media {
+  display: grid;
+  gap: 32px;
+}
+
+.media figure {
+  margin: 0;
+}
+
+.media figcaption {
+  margin-top: 8px;
+  color: var(--c-muted);
+  font-size: 0.875rem;
+}
+
+.activity-list {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.activity-card {
+  padding-top: 16px;
+  border-top: 1px solid var(--c-line);
+}
+
+.activity-card .meta {
+  color: var(--c-muted);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.slots {
+  color: var(--c-accent);
+  font-weight: 700;
+}
+
+.slots.full {
+  color: var(--c-muted);
+  text-decoration: line-through;
+}
+
+@media (min-width: 768px) {
+  .media {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+
+  .activity-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
