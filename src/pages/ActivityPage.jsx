@@ -1,42 +1,33 @@
-const activities = [
-  {
-    name: 'Fotosprehod po avtošovu',
-    date: '14. 3. 2027',
-    place: 'Ljubljana',
-    description: 'Skupno fotografiranje predelanih avtomobilov na srečanju.',
-    slots: 6,
-  },
-  {
-    name: 'Starodobniki ob zori',
-    date: '11. 4. 2027',
-    place: 'Bled',
-    description: 'Fotografiranje starodobnih vozil v jutranji svetlobi.',
-    slots: 0,
-  },
-  {
-    name: 'Detajli in platišča',
-    date: '9. 5. 2027',
-    place: 'Maribor',
-    description: 'Delavnica fotografiranja luči, platišč in karoserije.',
-    slots: 3,
-  },
-  {
-    name: 'Nočni avtomobilski kadri',
-    date: '20. 6. 2027',
-    place: 'Celje',
-    description: 'Dolga osvetlitev in fotografiranje avtomobilov ponoči.',
-    slots: 0,
-  },
-  {
-    name: 'Redka vozila na srečanju',
-    date: '18. 7. 2027',
-    place: 'Koper',
-    description: 'Iskanje redkih modelov in kompozicija v gneči.',
-    slots: 10,
-  },
-]
+import { useEffect, useState } from 'react'
+import { getDogodki } from '../api'
 
 function ActivityPage() {
+  const [dogodki, setDogodki] = useState([])
+  const [loading, setLoading] = useState(true)
+  const [error, setError] = useState(null)
+
+  useEffect(() => {
+    let active = true
+
+    async function loadDogodki() {
+      setLoading(true)
+      setError(null)
+      try {
+        const data = await getDogodki()
+        if (active) setDogodki(Array.isArray(data) ? data : [])
+      } catch (err) {
+        if (active) setError(err.message || 'Neznana napaka')
+      } finally {
+        if (active) setLoading(false)
+      }
+    }
+
+    loadDogodki()
+    return () => {
+      active = false
+    }
+  }, [])
+
   return (
     <main>
       <article>
@@ -105,18 +96,35 @@ function ActivityPage() {
 
         <section>
           <h2>Prihajajoče fotografske dejavnosti</h2>
-          <ul className="activity-list">
-            {activities.map((activity) => (
-              <li className="activity-card" key={activity.name}>
-                <h3>{activity.name}</h3>
-                <p className="meta">{activity.date} · {activity.place}</p>
-                <p>{activity.description}</p>
-                <p className={activity.slots === 0 ? 'slots full' : 'slots'}>
-                  {activity.slots === 0 ? 'Zasedeno' : `Prosta mesta: ${activity.slots}`}
-                </p>
-              </li>
-            ))}
-          </ul>
+          {loading && (
+            <p className="state loading" role="status">
+              Nalagam dogodke …
+            </p>
+          )}
+          {!loading && error && (
+            <p className="state error" role="alert">
+              Napaka pri pridobivanju dogodkov: {error}
+            </p>
+          )}
+          {!loading && !error && dogodki.length === 0 && (
+            <p className="state empty" role="status">
+              Trenutno ni napovedanih dogodkov.
+            </p>
+          )}
+          {!loading && !error && dogodki.length > 0 && (
+            <ul className="activity-list">
+              {dogodki.map((dogodek) => (
+                <li className="activity-card" key={dogodek.id}>
+                  <h3>{dogodek.naziv}</h3>
+                  <p className="meta">{dogodek.datum} · {dogodek.kraj}</p>
+                  <p>{dogodek.opis}</p>
+                  <p className={dogodek.prostaMesta === 0 ? 'slots full' : 'slots'}>
+                    {dogodek.prostaMesta === 0 ? 'Zasedeno' : `Prosta mesta: ${dogodek.prostaMesta}`}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          )}
         </section>
       </article>
     </main>

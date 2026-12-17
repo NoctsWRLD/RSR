@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom'
+
 function HomePage() {
   return (
     <main className="home-grid">
@@ -18,7 +20,7 @@ function HomePage() {
           <figcaption>Fotografija avtomobila iz osebnega fotografskega arhiva.</figcaption>
         </figure>
         <p className="cta-wrap">
-          <a className="cta" href="#dejavnost">Oglej si, kaj fotografiram</a>
+          <Link className="cta" to="/storitve">Poglej storitve in aktivnosti</Link>
         </p>
       </section>
 
@@ -34,9 +36,10 @@ function HomePage() {
       <section>
         <h2>Kaj lahko raziščeš?</h2>
         <ul>
-          <li><a href="#dejavnost">Dejavnost</a> opisuje motive in fotografski pristop.</li>
-          <li><a href="#informacije">Informacije</a> združujejo čas, lokacijo in dogovor.</li>
-          <li><a href="#kontakt">Kontakt</a> vsebuje Instagram profil in obrazec.</li>
+          <li><Link to="/storitve">Storitve</Link> združujejo fotografiranje, urejanje in izdelke s cenami.</li>
+          <li><Link to="/dejavnost">Dejavnost</Link> opisuje motive in fotografski pristop.</li>
+          <li><Link to="/informacije">Informacije</Link> združujejo čas, lokacijo in dogovor.</li>
+          <li><Link to="/kontakt">Kontakt</Link> vsebuje Instagram profil in obrazec.</li>
         </ul>
       </section>
     </main>

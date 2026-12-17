@@ -1,0 +1,226 @@
+{
+  "storitve": [
+    {
+      "id": 1,
+      "naziv": "Fotosprehod po avtošovu",
+      "opis": "Skupno fotografiranje predelanih avtomobilov na srečanju, s poudarkom na celotni silhueti in detajlih.",
+      "kategorija": "Avtomobilski dogodki",
+      "cena": 60,
+      "slika": "/slike/avto-1.jpg",
+      "razpolozljivost": true,
+      "trajanjeMin": 90
+    },
+    {
+      "id": 2,
+      "naziv": "Starodobniki ob zori",
+      "opis": "Fotografiranje starodobnih vozil v jutranji svetlobi na dogodkih in srečanjih ljubiteljev.",
+      "kategorija": "Avtomobilski dogodki",
+      "cena": 80,
+      "slika": "/slike/avto-2.jpg",
+      "razpolozljivost": true,
+      "trajanjeMin": 120
+    },
+    {
+      "id": 3,
+      "naziv": "Nočni avtomobilski kadri",
+      "opis": "Fotografiranje avtomobilov ponoči z dolgo osvetlitvijo in poudarkom na lučeh ter odsevih.",
+      "kategorija": "Avtomobilski dogodki",
+      "cena": 110,
+      "slika": "/slike/avto-1.jpg",
+      "razpolozljivost": false,
+      "trajanjeMin": 120
+    },
+    {
+      "id": 4,
+      "naziv": "Redka vozila na srečanju",
+      "opis": "Iskanje redkih modelov in fotografiranje v gneči avtomobilskega srečanja ali avtošova.",
+      "kategorija": "Avtomobilski dogodki",
+      "cena": 70,
+      "slika": "/slike/avto-2.jpg",
+      "razpolozljivost": true,
+      "trajanjeMin": 60
+    },
+    {
+      "id": 5,
+      "naziv": "Detajli in platišča na dogodku",
+      "opis": "Kratko fotografiranje podrobnosti na avtomobilskem dogodku: platišča, luči in karoserija.",
+      "kategorija": "Avtomobilski dogodki",
+      "cena": 45,
+      "slika": "/slike/avto-1.jpg",
+      "razpolozljivost": true,
+      "trajanjeMin": 45
+    },
+    {
+      "id": 6,
+      "naziv": "Izoliran portret avtomobila",
+      "opis": "Studijsko fotografiranje avtomobila na nevtralnem ozadju za predstavitev ali prodajo.",
+      "kategorija": "Studijsko fotografiranje",
+      "cena": 150,
+      "slika": "/slike/avto-2.jpg",
+      "razpolozljivost": true,
+      "trajanjeMin": 90
+    },
+    {
+      "id": 7,
+      "naziv": "Studijska osvetlitev karoserije",
+      "opis": "Nadzorovana osvetlitev, ki poudari linije karoserije in odseve barve avtomobila.",
+      "kategorija": "Studijsko fotografiranje",
+      "cena": 180,
+      "slika": "/slike/avto-1.jpg",
+      "razpolozljivost": true,
+      "trajanjeMin": 120
+    },
+    {
+      "id": 8,
+      "naziv": "Detajl kabine in armaturne plošče",
+      "opis": "Fotografiranje notranjosti vozila: sedeži, volan, instrumenti in materiali kabine.",
+      "kategorija": "Studijsko fotografiranje",
+      "cena": 120,
+      "slika": "/slike/avto-2.jpg",
+      "razpolozljivost": false,
+      "trajanjeMin": 60
+    },
+    {
+      "id": 9,
+      "naziv": "Zunanji detajli luči in platišč",
+      "opis": "Zbližnji posnetki žarometov, zavor in platišč v studijskih pogojih.",
+      "kategorija": "Studijsko fotografiranje",
+      "cena": 90,
+      "slika": "/slike/avto-1.jpg",
+      "razpolozljivost": true,
+      "trajanjeMin": 45
+    },
+    {
+      "id": 10,
+      "naziv": "Paket za prodajo vozila",
+      "opis": "Celovit nabor fotografij za oglas pri prodaji avtomobila: zunanjost, kabina in detajli.",
+      "kategorija": "Studijsko fotografiranje",
+      "cena": 200,
+      "slika": "/slike/avto-2.jpg",
+      "razpolozljivost": true,
+      "trajanjeMin": 150
+    },
+    {
+      "id": 11,
+      "naziv": "Osnovno barvno urejanje",
+      "opis": "Popravek svetlosti, kontrasta in barvnega ravnovesja za izbrane fotografije.",
+      "kategorija": "Urejanje fotografij",
+      "cena": 25,
+      "slika": "/slike/avto-1.jpg",
+      "razpolozljivost": true,
+      "trajanjeMin": 30
+    },
+    {
+      "id": 12,
+      "naziv": "Napredno retuširanje odsevov",
+      "opis": "Čiščenje motečih odsevov in podrobno retuširanje lakov ter stekel na avtomobilu.",
+      "kategorija": "Urejanje fotografij",
+      "cena": 60,
+      "slika": "/slike/avto-2.jpg",
+      "razpolozljivost": true,
+      "trajanjeMin": 60
+    },
+    {
+      "id": 13,
+      "naziv": "Odstranjevanje ozadja",
+      "opis": "Izolacija avtomobila od ozadja za uporabo na spletni strani ali v katalogu.",
+      "kategorija": "Urejanje fotografij",
+      "cena": 40,
+      "slika": "/slike/avto-1.jpg",
+      "razpolozljivost": false,
+      "trajanjeMin": 45
+    },
+    {
+      "id": 14,
+      "naziv": "Filmski barvni videz",
+      "opis": "Urejanje fotografij z domišljijskim filmskim barvnim videzom in zrnom.",
+      "kategorija": "Urejanje fotografij",
+      "cena": 50,
+      "slika": "/slike/avto-2.jpg",
+      "razpolozljivost": true,
+      "trajanjeMin": 45
+    },
+    {
+      "id": 15,
+      "naziv": "Retuširanje tablic in napisov",
+      "opis": "Zakrivanje registrskih tablic in odstranjevanje motečih napisov z vozila na fotografiji.",
+      "kategorija": "Urejanje fotografij",
+      "cena": 30,
+      "slika": "/slike/avto-1.jpg",
+      "razpolozljivost": true,
+      "trajanjeMin": 30
+    },
+    {
+      "id": 16,
+      "naziv": "Foto album avtošova",
+      "opis": "Izbor in priprava fotografij z avtomobilskega dogodka v tiskanem foto albumu.",
+      "kategorija": "Fotografski izdelki",
+      "cena": 85,
+      "slika": "/slike/avto-2.jpg",
+      "razpolozljivost": true,
+      "trajanjeMin": 20
+    },
+    {
+      "id": 17,
+      "naziv": "Velika stenska fotografija",
+      "opis": "Tisk izbrane avtomobilske fotografije v velikem formatu za steno.",
+      "kategorija": "Fotografski izdelki",
+      "cena": 130,
+      "slika": "/slike/avto-1.jpg",
+      "razpolozljivost": false,
+      "trajanjeMin": 15
+    },
+    {
+      "id": 18,
+      "naziv": "Digitalni paket za Instagram",
+      "opis": "Izbrane fotografije, pripravljene v formatu za objavo na družbenih omrežjih.",
+      "kategorija": "Fotografski izdelki",
+      "cena": 55,
+      "slika": "/slike/avto-2.jpg",
+      "razpolozljivost": true,
+      "trajanjeMin": 25
+    }
+  ],
+  "dogodki": [
+    {
+      "id": 1,
+      "naziv": "Fotosprehod po avtošovu",
+      "datum": "14. 3. 2027",
+      "kraj": "Ljubljana",
+      "opis": "Skupno fotografiranje predelanih avtomobilov na srečanju.",
+      "prostaMesta": 6
+    },
+    {
+      "id": 2,
+      "naziv": "Starodobniki ob zori",
+      "datum": "11. 4. 2027",
+      "kraj": "Bled",
+      "opis": "Fotografiranje starodobnih vozil v jutranji svetlobi.",
+      "prostaMesta": 0
+    },
+    {
+      "id": 3,
+      "naziv": "Detajli in platišča",
+      "datum": "9. 5. 2027",
+      "kraj": "Maribor",
+      "opis": "Delavnica fotografiranja luči, platišč in karoserije.",
+      "prostaMesta": 3
+    },
+    {
+      "id": 4,
+      "naziv": "Nočni avtomobilski kadri",
+      "datum": "20. 6. 2027",
+      "kraj": "Celje",
+      "opis": "Dolga osvetlitev in fotografiranje avtomobilov ponoči.",
+      "prostaMesta": 0
+    },
+    {
+      "id": 5,
+      "naziv": "Redka vozila na srečanju",
+      "datum": "18. 7. 2027",
+      "kraj": "Koper",
+      "opis": "Iskanje redkih modelov in kompozicija v gneči.",
+      "prostaMesta": 10
+    }
+  ]
+}
